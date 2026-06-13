@@ -1,0 +1,33 @@
+# ============================================================
+# University RAG Chatbot — Python Dependencies
+# Phase 1: Environment Setup
+# ============================================================
+
+# --- PDF Processing ---
+pdfplumber==0.11.4
+
+# --- Text Chunking (LangChain) ---
+langchain-text-splitters==0.3.8
+
+# --- Embeddings Model (local, free) ---
+sentence-transformers==3.3.1
+
+# --- Vector Database ---
+pinecone==5.4.2
+
+# --- LLM — Groq (free tier: 14,400 req/day, replaces Gemini) ---
+groq==0.30.0
+
+# --- Backend API ---
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+pydantic==2.10.4
+
+# --- Utilities ---
+python-dotenv==1.0.1
+tqdm==4.67.1
+
+# --- Web Scraping ---
+beautifulsoup4==4.12.3
+requests==2.32.3

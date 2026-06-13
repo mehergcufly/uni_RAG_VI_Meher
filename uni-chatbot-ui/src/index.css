@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Custom animations not in Tailwind ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+@keyframes bounce3 {
+  0%, 60%, 100% { transform: translateY(0);   }
+  30%           { transform: translateY(-7px); }
+}
+@keyframes glow-pulse {
+  0%, 100% { box-shadow: 0 0 20px rgba(51, 115, 245, 0.3); }
+  50%      { box-shadow: 0 0 40px rgba(51, 115, 245, 0.6); }
+}
+
+.animate-fadeUp   { animation: fadeUp 0.35s ease forwards; }
+.animate-bounce3  { animation: bounce3 1.1s ease-in-out infinite; }
+.animate-glow     { animation: glow-pulse 2.5s ease-in-out infinite; }
+
+/* Delay helpers for staggered typing dots */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }

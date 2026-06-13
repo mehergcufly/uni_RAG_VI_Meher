@@ -1,0 +1,42 @@
+# ============================================================
+# University RAG Chatbot — .gitignore
+# ============================================================
+
+# --- SECRET: Never commit these ---
+.env
+*.pem
+*.key
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+.venv/
+venv/
+env/
+.Python
+pip-log.txt
+
+# --- PDFs (often large, keep local) ---
+pdfs/
+*.pdf
+
+# --- IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Build outputs ---
+dist/
+build/
+*.egg-info/
+
+# --- Node.js (for React frontend) ---
+node_modules/
+npm-debug.log*

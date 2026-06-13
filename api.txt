@@ -1,0 +1,11 @@
+pinecone : 
+
+pcsk_5HhxhJ_4AANg9WToZyzXkxqxjtTTMEYoQkiou52ougQLJ7cWt5EwncrnCkZ4maS2UmJrsD
+
+gemini : 
+
+AIzaSyB-5NPm2t0TOcYsSU1Hh2b1uKHmUqEPq_A
+
+groq :
+
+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
